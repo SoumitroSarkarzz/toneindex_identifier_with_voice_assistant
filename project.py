@@ -1,5 +1,5 @@
 """
-skin_tone_portfolio.py
+
 Portfolio-ready Python project:
 - Webcam live feed (OpenCV)
 - Largest face detection & smooth robotic-style bounding box
